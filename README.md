@@ -1,27 +1,46 @@
-# Hi there 👋, I'm Daniel Willians
-🔹 Data Engineer | Azure Data Engineer | Big Data Enthusiast
+# Hi, I'm Daniel Willians 👋
 
-I’m a Data Engineer with 6 years of experience specializing in the Azure ecosystem, Databricks, Big Data solutions, and data governance. I focus on building scalable, end-to-end data pipelines and delivering actionable insights through real-time data access.
+**Senior Data Engineer | Azure Databricks | Apache Spark | Cloud Data Platforms**
 
-## What I do:
-I design and optimize ETL/ELT pipelines, cloud architectures, and data solutions to ensure high-quality data for analytics. Proficient in Azure Data Factory, Databricks, Apache Spark, and Power BI.
+I'm a Senior Data Engineer with 6+ years of experience designing, developing, and maintaining data solutions, with a focus on Microsoft Azure, Databricks, Apache Spark, and data governance.
 
-## Key Highlights:
+I work with end-to-end data pipelines, from ingestion and transformation to data modeling, orchestration, and production monitoring. My experience includes integrating enterprise data sources and building reliable data platforms for analytics and business operations.
 
-- Optimized data pipelines in Azure for business intelligence and analytics.
-- Developed Power BI dashboards, empowering data-driven decision-making.
-- Led data governance initiatives, ensuring GDPR and LGPD compliance.
+## Technical Expertise
 
-## Always learning:
-Focused on continuous growth in cloud solutions, Databricks, AI, Gen AI, and productivity.
+- **Data Engineering:** ETL/ELT, data ingestion, data transformation, data modeling, and pipeline optimization
+- **Cloud & Data Platforms:** Microsoft Azure, Azure Databricks, Azure Data Factory, Azure Data Lake Storage, and Microsoft Fabric
+- **Data Processing:** Apache Spark, PySpark, SQL, and Delta Lake
+- **Architecture & Governance:** Lakehouse Architecture, Medallion Architecture, Unity Catalog, and data quality
+- **Analytics & Integration:** Power BI, REST APIs, and enterprise data integrations
+- **Development Practices:** Git, CI/CD, and production troubleshooting
 
-## Explore my portfolio:
-[Visit my website](https://danielwisouza.github.io)
+## Professional Experience
 
-## Contact:
-[![Github Badge](https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/danielwisouza)](https://github.com/danielwisouza)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/danielwisouza/)](https://www.linkedin.com/in/danielwisouza/)
-[![Whatsapp Badge](https://img.shields.io/badge/-Whatsapp-4CA143?style=flat-square&logo=Whatsapp&logoColor=white&link=https://api.whatsapp.com/send?phone=5512997168498&text=Hello!)](https://api.whatsapp.com/send?phone=5512997168498&text=Hello!)
-[![Outlook Badge](https://img.shields.io/badge/Outlook-0078D4?style=flat-square&logo=Microsoft%20Outlook&logoColor=white&link=mailto:daniel.wis@outlook.com)](mailto:daniel.wis@outlook.com)
+My work focuses on building and maintaining data solutions in enterprise environments, including:
 
+- Developing and optimizing data pipelines using Azure Databricks, PySpark, and SQL.
+- Designing data ingestion and transformation workflows across Bronze, Silver, and Gold layers.
+- Integrating enterprise systems and cloud data platforms to support analytics and reporting.
+- Implementing data quality checks, monitoring, and operational improvements for production pipelines.
+- Supporting data governance and controlled access to enterprise datasets.
 
+## Certifications
+
+- Databricks Certified Data Engineer Professional
+- Databricks Certified Data Engineer Associate
+- Databricks Certified Associate Developer for Apache Spark
+- Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)
+- Microsoft Certified: Azure Data Engineer Associate (DP-203)
+
+## Portfolio
+
+Explore my technical projects, implementations, and data engineering work:
+
+**[Visit My Portfolio](https://danielwisouza.com)**
+
+## Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/danielwisouza](https://www.linkedin.com/in/danielwisouza/)
+- **GitHub:** [github.com/danielwisouza](https://github.com/danielwisouza)
+- **Email:** [daniel.wis@outlook.com](mailto:daniel.wis@outlook.com)
