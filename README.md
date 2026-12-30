@@ -1,6 +1,4 @@
-# Hi, I’m Daniel Willians
-
-**Senior Data Engineer**
+![Daniel Willians — Senior Data Engineer | Azure Databricks · Microsoft Fabric · AI](assets/profile-banner.gif)
 
 I build and maintain data pipelines on Azure, from ingestion and transformation to data quality and monitoring in production.
 
