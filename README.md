@@ -1,4 +1,4 @@
-![Daniel Willians de Souza — Senior Data Engineer | Azure Databricks · Microsoft Fabric · AI](assets/profile-banner.gif)
+![Daniel Willians de Souza — Senior Data Engineer | Azure Databricks · Microsoft Fabric · AI](profile-banner.gif)
 
 **Senior Data Engineer | Azure Databricks · Microsoft Fabric · Lakehouse Architecture**
 
