@@ -1,7 +1,5 @@
 ![Daniel Willians de Souza — Senior Data Engineer | Azure Databricks · Microsoft Fabric · AI](assets/profile-banner.gif)
 
-# Daniel Willians de Souza
-
 **Senior Data Engineer | Azure Databricks · Microsoft Fabric · Lakehouse Architecture**
 
 I build and maintain production data pipelines on Azure, tune Spark workloads, and help teams migrate data platforms. My work spans ingestion, transformation, data quality checks, and production monitoring.
